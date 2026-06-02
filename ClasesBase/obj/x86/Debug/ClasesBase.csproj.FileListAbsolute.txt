@@ -1,0 +1,10 @@
+F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\ClasesBase.exe
+F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\ClasesBase.pdb
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.Properties.Resources.resources
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.exe
+F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.pdb
+F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\bdAlu.mdf
+F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\bdAlu_log.ldf

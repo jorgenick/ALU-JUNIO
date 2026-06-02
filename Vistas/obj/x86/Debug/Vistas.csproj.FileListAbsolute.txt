@@ -1,0 +1,13 @@
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\Vistas.exe
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\Vistas.pdb
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\ClasesBase.exe
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\ClasesBase.pdb
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\Vistas.Properties.Resources.resources
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\Vistas.exe
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\Vistas.pdb
+F:\ALUMNO_JUNIO\Vistas\obj\x86\Debug\Vistas.AlumnoForm.resources
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\bdAlu.mdf
+F:\ALUMNO_JUNIO\Vistas\bin\Debug\bdAlu_log.ldf
