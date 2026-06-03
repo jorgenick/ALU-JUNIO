@@ -8,3 +8,14 @@ F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.exe
 F:\ALUMNO_JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.pdb
 F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\bdAlu.mdf
 F:\ALUMNO_JUNIO\ClasesBase\bin\Debug\bdAlu_log.ldf
+F:\ALU-JUNIO\ClasesBase\bin\Debug\bdAlu.mdf
+F:\ALU-JUNIO\ClasesBase\bin\Debug\bdAlu_log.ldf
+F:\ALU-JUNIO\ClasesBase\bin\Debug\ClasesBase.pdb
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\ResolveAssemblyReference.cache
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.Properties.Resources.resources
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\GenerateResource.read.1.tlog
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\GenerateResource.write.1.tlog
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.pdb
+F:\ALU-JUNIO\ClasesBase\bin\Debug\ClasesBase.dll
+F:\ALU-JUNIO\ClasesBase\obj\x86\Debug\ClasesBase.dll
+F:\ALU-JUNIO\ClasesBase\bin\Debug\ClasesBase.dll.config
